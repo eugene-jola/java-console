@@ -3,13 +3,10 @@ void main() {
     String x1, x2;
     int y1=0,y2=0;
     Boolean approvelInput = false;
-    while (!approvelInput) {
         System.out.println("Podaj pierwszą liczbę: ");
         y1 = getInput(x1 = input.nextLine());
         System.out.println("Podaj drugą liczbę: ");
         y2 = getInput(x2 = input.nextLine());
-        approvelInput = true;
-    }
     System.out.println("Największy wspólny dzielnik to: "+nwd(y1,y2));
 }
 public int nwd(int yy1, int yy2) {
